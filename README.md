@@ -2,6 +2,6 @@
 
 ## Business Achievements
 
-- [Flipkart Seller Achievements (2022-23)](Certificates-Business-Achievements/Flipkart_Seller_Achievements_2022-2023.pdf)
+My e-commerce business achievements and professional credentials.
 
-- [ColorHawks Trademark Registration](Certificates-Business-Achievements/ColorHawks_Trademark_Registration.pdf)
+[View Business Achievements & Certificates](Certificates/Business-Achievements/)
